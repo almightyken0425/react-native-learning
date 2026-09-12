@@ -92,7 +92,7 @@ npm run lint
 - 文件修改後執行寫作 lint。
 
 ```bash
-python3 ~/.agents/skills/universal_writing_linter/scripts/lint_spec.py "$target"
+python3 ~/.codex/scripts/lint_markdown.py "$target"
 ```
 
 - 交付前檢查指令漂移。
@@ -102,7 +102,7 @@ python3 ~/.agents/skills/universal_writing_linter/scripts/lint_spec.py "$target"
 ```
 
 - 預覽只在使用者要求時啟動。
-- iOS 驗證使用 `sim-review`。
+- iOS 驗證使用 `test-ios`。
 
 ---
 
